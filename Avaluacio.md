@@ -23,13 +23,24 @@ Ponderacions:
   * 2 correcte:   el lector té una idea clara, tot i que li queda algun dubte
   * 3 excel·lent: El lector entén perfectament de què estem parlant
 
-| Projecte        | C1 | C2 | C3 | S1 | S2 | S3 | A1 | A2 |
-|-----------------|----|----|----|----|----|----|----|----|
-| AlmostReal      |    |    |    |    |    |    |    |    |
-| GameTruk        |    |    |    |    |    |    |    |    |
-| GymLeveling     |    |    |    |    |    |    |    |    |
-| IHateSpan       |    |    |    |    |    |    |    |    |
-| La Fusta Làctea |    |    |    |    |    |    |    |    |
-| MyBread         |    |    |    |    |    |    |    |    |
-| OfAI            |    |    |    |    |    |    |    |    |
-| UnderLabs       |    |    |    |    |    |    |    |    |
+| Esborrany       | C1 | C2 | C3 | S1 | S2 | S3 | A1 | A2 | TOTAL |
+|-----------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|------:|
+| AlmostReal      |  3 |  3 |  3 |  2 |  3 |  3 |  1 |  1 |   19  |
+| GameTruk        |  2 |  3 |  3 |  2 |  3 |  3 |  2 |  1 |   17  |
+| GymLeveling     |  3 |  1 |  2 |  3 |  2 |  2 |  2 |  2 |   17  |
+| IHateSpan       |  3 |  3 |  2 |  2 |  2 |  3 |  2 |  1 |   18  |
+| La Fusta Làctea |    |    |    |    |    |    |    |    |   12  |
+| MyBread         |  3 |  3 |  2 |  3 |  2 |  2 |  3 |  2 |   20  |
+| OfAI            |  3 |  3 |  3 |  3 |  3 |  3 |  0 |  0 |   18  |
+| UnderLabs       |  3 |  3 |  3 |  3 |  2 |  2 |  2 |  1 |   19  |
+
+| Esborrany       | S1 | S2 | S3 | TOTAL |
+|-----------------|:--:|:--:|:--:|------:|
+| AlmostReal      |    |    |    |       |
+| GameTruk        |    |    |    |       |
+| GymLeveling     |    |    |    |       |
+| IHateSpan       |    |    |    |       |
+| La Fusta Làctea |    |    |    |       |
+| MyBread         |    |    |    |       |
+| OfAI            |    |    |    |       |
+| UnderLabs       |    |    |    |       |
