@@ -34,7 +34,7 @@ Ponderacions:
 | OfAI            |  3 |  3 |  3 |  3 |  3 |  3 |  0 |  0 |   18  |
 | UnderLabs       |  3 |  3 |  3 |  3 |  2 |  2 |  2 |  1 |   19  |
 
-| Esborrany       | S1 | S2 | S3 | TOTAL |
+| Sistema         | S1 | S2 | S3 | TOTAL |
 |-----------------|:--:|:--:|:--:|------:|
 | AlmostReal      |    |    |    |       |
 | GameTruk        |    |    |    |       |
